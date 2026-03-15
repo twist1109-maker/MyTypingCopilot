@@ -1,0 +1,4 @@
+pynput
+PyQt6
+pygetwindow
+psutil
